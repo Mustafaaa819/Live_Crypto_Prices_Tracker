@@ -4,10 +4,15 @@ with open("threshold.json") as thresh_file:
     threshold = json.load(thresh_file)
 
 def check_threshold(prices):
+    results = {}
     for coin, price in prices.items():
         if coin in threshold:
-            threshold_price = threshold[coin]
-            if price >= threshold_price:
-                print(f"\033[92mALERT 🚀 {coin.upper()} hit {price} USD (Target {threshold_price})\033[0m")
+            target = threshold[coin]
+            if price >= target:
+                results[coin] = {"price": price, "status": "Target Hit"}
             else:
-                print(f"\033[93m{coin.upper()} is at {price} USD (Target {threshold_price})\033[0m")
+                percent = price / target
+                results[coin] = {"price": price, "status": f"{percent:.0%} of Target"}
+        else:
+            results[coin] = {"price": price, "status": "No Target"}
+    return results

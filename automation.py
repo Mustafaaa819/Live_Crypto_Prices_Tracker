@@ -4,6 +4,7 @@ import schedule
 from utils import logger
 from utils.threshold_alerts import check_threshold
 from Code import get_live_prices, save_live_prices
+from utils.fancy_table import print_fancy_table
 
 
 with open("coins.json") as coins_file:
@@ -14,8 +15,9 @@ def joB():
 
     try:
         prices = get_live_prices(coins)
-        check_threshold(prices)
+        result = check_threshold(prices)
         save_live_prices(prices)
+        print_fancy_table(result, live=True)
         logger.info(f"Live-Prices fetched successfully")
     except Exception as e:
         logger.error(f"Unexpected Error: {e}")
