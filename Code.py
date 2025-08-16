@@ -41,7 +41,7 @@ def save_live_prices(prices):
 
     #Now Saving Historical Prices of Coins:
     df_history = df.copy()
-    df_history.insert(0, "TimeStamp", datetime.now().strftime('%Y-%m-%d %H:%M:%S'))
+    df_history.insert(0, "TimeStamp", datetime.now().strftime('%Y-%m-%d %I:%M:%S %p'))
     df_history.to_csv("Data/history.csv", index=False, mode="a", header=not os.path.exists("Data/history.csv"))
     logger.info("Historical prices Saved to Data/history.csv")
 
