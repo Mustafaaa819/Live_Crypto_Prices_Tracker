@@ -7,13 +7,6 @@ env/
 # Python cache
 __pycache__/
 
-# Logs
-logs/
-*.log
-
-# Data files
-Data/*.csv
-
 # Environment variables / secrets
 .env
 *.env

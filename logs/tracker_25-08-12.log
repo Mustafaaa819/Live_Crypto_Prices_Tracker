@@ -1,0 +1,14 @@
+2025-08-12 15:35:57,870 - INFO - Unexpected Error: 'NoneType' object has no attribute 'get'
+2025-08-12 15:35:57,872 - WARNING - No Latest prices available
+2025-08-12 15:40:44,071 - INFO - Live Prices fetched: {'bitcoin': None, 'ethereum': None, 'dogecoin': None}
+2025-08-12 15:40:44,105 - INFO - Latest prices saved to Data/prices.csv
+2025-08-12 15:40:44,119 - INFO - Historical prices saved to Data/history.csv
+2025-08-12 15:41:29,842 - INFO - Live Prices fetched: {'bitcoin': None, 'ethereum': None, 'dogecoin': None}
+2025-08-12 15:41:29,865 - INFO - Latest prices saved to Data/prices.csv
+2025-08-12 15:41:29,875 - INFO - Historical prices saved to Data/history.csv
+2025-08-12 15:43:09,580 - INFO - Live Prices fetched: {'bitcoin': None, 'ethereum': None, 'dogecoin': None}
+2025-08-12 15:43:09,605 - INFO - Latest prices saved to Data/prices.csv
+2025-08-12 15:43:09,616 - INFO - Historical prices saved to Data/history.csv
+2025-08-12 15:46:54,994 - INFO - Live Prices fetched: {'bitcoin': 118395, 'ethereum': 4286.23, 'dogecoin': 0.220687}
+2025-08-12 15:46:55,014 - INFO - Latest prices saved to Data/prices.csv
+2025-08-12 15:46:55,025 - INFO - Historical prices saved to Data/history.csv

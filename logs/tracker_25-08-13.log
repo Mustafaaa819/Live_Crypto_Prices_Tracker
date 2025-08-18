@@ -1,0 +1,95 @@
+2025-08-13 12:02:02,265 - INFO - Live Prices fetched: {'bitcoin': 119375, 'ethereum': 4622.02, 'dogecoin': 0.235997}
+2025-08-13 12:02:02,283 - INFO - Latest prices saved to Data/prices.csv
+2025-08-13 12:02:02,296 - INFO - Historical prices saved to Data/history.csv
+2025-08-13 12:02:52,032 - INFO - Live Prices fetched: {'bitcoin': 119375, 'ethereum': 4622.02, 'dogecoin': 0.235997}
+2025-08-13 12:02:52,044 - INFO - Latest prices saved to Data/prices.csv
+2025-08-13 12:02:52,051 - INFO - Historical prices saved to Data/history.csv
+2025-08-13 12:05:33,298 - INFO - Live Prices fetched: {'bitcoin': 119407, 'ethereum': 4625.24, 'dogecoin': 0.236303, 'solana': 195.93}
+2025-08-13 12:05:33,321 - INFO - Latest prices saved to Data/prices.csv
+2025-08-13 12:05:33,332 - INFO - Historical prices saved to Data/history.csv
+2025-08-13 15:29:11,919 - INFO - Live Prices fetched: {'bitcoin': 120329, 'ethereum': 4695.14, 'dogecoin': 0.248048, 'solana': 201.45}
+2025-08-13 15:29:11,930 - INFO - Latest prices saved to Data/prices.csv
+2025-08-13 15:29:11,938 - INFO - Historical prices saved to Data/history.csv
+2025-08-13 15:47:44,803 - INFO - Live Prices fetched: {'bitcoin': 120406, 'ethereum': 4697.31, 'dogecoin': 0.247396, 'solana': 201.34}
+2025-08-13 15:47:44,822 - INFO - Latest prices saved to Data/prices.csv
+2025-08-13 15:47:44,837 - INFO - Historical prices saved to Data/history.csv
+2025-08-13 15:56:45,837 - INFO - Live Prices fetched: {'bitcoin': 120452, 'ethereum': 4698.24, 'dogecoin': 0.247313, 'solana': 201.73}
+2025-08-13 15:56:45,859 - INFO - Latest prices saved to Data/prices.csv
+2025-08-13 15:56:45,871 - INFO - Historical prices saved to Data/history.csv
+2025-08-13 16:17:03,549 - INFO - Live Prices fetched: {'bitcoin': 120607, 'ethereum': 4695.68, 'dogecoin': 0.247255, 'solana': 201.29}
+2025-08-13 16:17:03,575 - INFO - Latest prices saved to Data/prices.csv
+2025-08-13 16:17:03,589 - INFO - Historical prices saved to Data/history.csv
+2025-08-13 16:18:04,558 - INFO - Live Prices fetched: {'bitcoin': 120594, 'ethereum': 4693.8, 'dogecoin': 0.247169, 'solana': 201.24}
+2025-08-13 16:18:04,572 - INFO - Latest prices saved to Data/prices.csv
+2025-08-13 16:18:04,581 - INFO - Historical prices saved to Data/history.csv
+2025-08-13 17:05:30,505 - INFO - Starting Scheduler...
+2025-08-13 17:05:40,588 - INFO - Running Scheduled Prices fetching...
+2025-08-13 17:05:41,528 - INFO - Live Prices fetched: {'bitcoin': 120598, 'ethereum': 4689.6, 'dogecoin': 0.24678, 'solana': 201.09}
+2025-08-13 17:05:41,550 - INFO - Latest Prices saved to Data/prices.csv
+2025-08-13 17:05:41,563 - INFO - Historical prices Saved to Data/history.csv
+2025-08-13 17:05:41,564 - INFO - Scheduled Prices Fetched
+2025-08-13 17:05:51,658 - INFO - Running Scheduled Prices fetching...
+2025-08-13 17:05:52,276 - INFO - Live Prices fetched: {'bitcoin': 120598, 'ethereum': 4689.6, 'dogecoin': 0.24678, 'solana': 201.09}
+2025-08-13 17:05:52,290 - INFO - Latest Prices saved to Data/prices.csv
+2025-08-13 17:05:52,311 - INFO - Historical prices Saved to Data/history.csv
+2025-08-13 17:05:52,312 - INFO - Scheduled Prices Fetched
+2025-08-13 17:06:02,358 - INFO - Running Scheduled Prices fetching...
+2025-08-13 17:06:03,037 - INFO - Live Prices fetched: {'bitcoin': 120598, 'ethereum': 4689.6, 'dogecoin': 0.24678, 'solana': 201.09}
+2025-08-13 17:06:03,049 - INFO - Latest Prices saved to Data/prices.csv
+2025-08-13 17:06:03,061 - INFO - Historical prices Saved to Data/history.csv
+2025-08-13 17:06:03,062 - INFO - Scheduled Prices Fetched
+2025-08-13 17:06:13,150 - INFO - Running Scheduled Prices fetching...
+2025-08-13 17:06:13,678 - INFO - Live Prices fetched: {'bitcoin': 120598, 'ethereum': 4689.6, 'dogecoin': 0.24678, 'solana': 201.09}
+2025-08-13 17:06:13,686 - INFO - Latest Prices saved to Data/prices.csv
+2025-08-13 17:06:13,696 - INFO - Historical prices Saved to Data/history.csv
+2025-08-13 17:06:13,696 - INFO - Scheduled Prices Fetched
+2025-08-13 17:06:23,785 - INFO - Running Scheduled Prices fetching...
+2025-08-13 17:06:24,245 - INFO - Live Prices fetched: {'bitcoin': 120598, 'ethereum': 4689.6, 'dogecoin': 0.24678, 'solana': 201.09}
+2025-08-13 17:06:24,254 - INFO - Latest Prices saved to Data/prices.csv
+2025-08-13 17:06:24,265 - INFO - Historical prices Saved to Data/history.csv
+2025-08-13 17:06:24,265 - INFO - Scheduled Prices Fetched
+2025-08-13 17:06:34,339 - INFO - Running Scheduled Prices fetching...
+2025-08-13 17:06:34,755 - INFO - Live Prices fetched: {'bitcoin': 120598, 'ethereum': 4689.6, 'dogecoin': 0.24678, 'solana': 201.09}
+2025-08-13 17:06:34,771 - INFO - Latest Prices saved to Data/prices.csv
+2025-08-13 17:06:34,784 - INFO - Historical prices Saved to Data/history.csv
+2025-08-13 17:06:34,784 - INFO - Scheduled Prices Fetched
+2025-08-13 17:06:44,853 - INFO - Running Scheduled Prices fetching...
+2025-08-13 17:06:45,666 - INFO - Live Prices fetched: {'bitcoin': 120594, 'ethereum': 4689.23, 'dogecoin': 0.246795, 'solana': 201.09}
+2025-08-13 17:06:45,675 - INFO - Latest Prices saved to Data/prices.csv
+2025-08-13 17:06:45,681 - INFO - Historical prices Saved to Data/history.csv
+2025-08-13 17:06:45,681 - INFO - Scheduled Prices Fetched
+2025-08-13 17:06:55,785 - INFO - Running Scheduled Prices fetching...
+2025-08-13 17:06:56,167 - INFO - Live Prices fetched: {'bitcoin': 120594, 'ethereum': 4689.23, 'dogecoin': 0.246795, 'solana': 201.09}
+2025-08-13 17:06:56,174 - INFO - Latest Prices saved to Data/prices.csv
+2025-08-13 17:06:56,181 - INFO - Historical prices Saved to Data/history.csv
+2025-08-13 17:06:56,183 - INFO - Scheduled Prices Fetched
+2025-08-13 17:07:06,246 - INFO - Running Scheduled Prices fetching...
+2025-08-13 17:07:06,665 - INFO - Live Prices fetched: {'bitcoin': 120594, 'ethereum': 4689.23, 'dogecoin': 0.246795, 'solana': 201.09}
+2025-08-13 17:07:06,675 - INFO - Latest Prices saved to Data/prices.csv
+2025-08-13 17:07:06,684 - INFO - Historical prices Saved to Data/history.csv
+2025-08-13 17:07:06,684 - INFO - Scheduled Prices Fetched
+2025-08-13 17:07:16,736 - INFO - Running Scheduled Prices fetching...
+2025-08-13 17:07:17,401 - INFO - Live Prices fetched: {'bitcoin': 120594, 'ethereum': 4689.23, 'dogecoin': 0.246795, 'solana': 201.09}
+2025-08-13 17:07:17,406 - INFO - Latest Prices saved to Data/prices.csv
+2025-08-13 17:07:17,413 - INFO - Historical prices Saved to Data/history.csv
+2025-08-13 17:07:17,413 - INFO - Scheduled Prices Fetched
+2025-08-13 17:07:27,467 - INFO - Running Scheduled Prices fetching...
+2025-08-13 17:07:27,879 - INFO - Live Prices fetched: {'bitcoin': 120594, 'ethereum': 4689.23, 'dogecoin': 0.246795, 'solana': 201.09}
+2025-08-13 17:07:27,887 - INFO - Latest Prices saved to Data/prices.csv
+2025-08-13 17:07:27,896 - INFO - Historical prices Saved to Data/history.csv
+2025-08-13 17:07:27,896 - INFO - Scheduled Prices Fetched
+2025-08-13 17:07:37,944 - INFO - Running Scheduled Prices fetching...
+2025-08-13 17:07:38,613 - INFO - Live Prices fetched: {'bitcoin': 120594, 'ethereum': 4689.23, 'dogecoin': 0.246795, 'solana': 201.09}
+2025-08-13 17:07:38,628 - INFO - Latest Prices saved to Data/prices.csv
+2025-08-13 17:07:38,644 - INFO - Historical prices Saved to Data/history.csv
+2025-08-13 17:07:38,644 - INFO - Scheduled Prices Fetched
+2025-08-13 17:07:48,752 - INFO - Running Scheduled Prices fetching...
+2025-08-13 17:07:49,936 - INFO - Live Prices fetched: {'bitcoin': 120601, 'ethereum': 4688.87, 'dogecoin': 0.246835, 'solana': 201.09}
+2025-08-13 17:07:49,947 - INFO - Latest Prices saved to Data/prices.csv
+2025-08-13 17:07:49,957 - INFO - Historical prices Saved to Data/history.csv
+2025-08-13 17:07:49,957 - INFO - Scheduled Prices Fetched
+2025-08-13 17:08:00,026 - INFO - Running Scheduled Prices fetching...
+2025-08-13 17:08:00,606 - INFO - Live Prices fetched: {'bitcoin': 120601, 'ethereum': 4688.87, 'dogecoin': 0.246835, 'solana': 201.09}
+2025-08-13 17:08:00,612 - INFO - Latest Prices saved to Data/prices.csv
+2025-08-13 17:08:00,620 - INFO - Historical prices Saved to Data/history.csv
+2025-08-13 17:08:00,620 - INFO - Scheduled Prices Fetched
