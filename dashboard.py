@@ -1,10 +1,8 @@
 import os
-import time
 import requests
 import pandas as pd
 import streamlit as st
 import plotly.express as px
-from streamlit_autorefresh import st_autorefresh
 
 # ----------------------------
 # CONFIG & PAGE
@@ -39,10 +37,8 @@ days_option = st.sidebar.selectbox(
     help="Number of days of history to fetch (or 'max')."
 )
 
-auto_refresh = st.sidebar.checkbox("Auto-refresh", value=True)
-refresh_sec = st.sidebar.slider("Refresh every (seconds)", 10, 120, 30)
-if auto_refresh:
-    st_autorefresh(interval=refresh_sec * 1000, key="refresh")
+# Refresh button
+refresh = st.sidebar.button("🔄 Refresh Data")
 
 # ----------------------------
 # API HELPERS (cached)
@@ -81,6 +77,12 @@ def fetch_market_chart(coin: str, vs: str = VS_CURRENCY, days=30):
     df = df.drop(columns=["timestamp_ms"])
     return df
 
+# If refresh button is clicked -> clear cache
+if refresh:
+    fetch_current_price.clear()
+    fetch_market_chart.clear()
+    st.cache_data.clear()
+
 # ----------------------------
 # DATA FETCH + UI
 # ----------------------------
@@ -100,7 +102,7 @@ try:
 except requests.exceptions.HTTPError as e:
     status = getattr(e.response, "status_code", "unknown")
     if status == 429:
-        st.error("Rate limited by API (HTTP 429). Please reduce refresh rate.")
+        st.error("Rate limited by API (HTTP 429). Please try again later.")
     else:
         st.error(f"Price fetch failed (HTTP {status}).")
 except Exception as e:
@@ -137,7 +139,7 @@ try:
 except requests.exceptions.HTTPError as e:
     status = getattr(e.response, "status_code", "unknown")
     if status == 429:
-        st.error("Rate limited by API (HTTP 429). Try a longer refresh interval.")
+        st.error("Rate limited by API (HTTP 429). Please try again later.")
     else:
         st.error(f"History fetch failed (HTTP {status}).")
 except Exception as e:
