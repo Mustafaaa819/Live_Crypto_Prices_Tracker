@@ -9,6 +9,12 @@ In initial phases of the development of this program, a **basic skeleton** was p
 # 📍 Automation
 I used Python **Scheduler** to automate the script, prices were fetched, were checked for threshold and then saved to prices.csv and history.csv. User can modify the the time, after how much seconds, minutes even hours in the **automation.py** script.
 
+# Matplotlib_Graphs
+- I used matplotlib library to plot graphs for the historical prices of Specified coins, then auto-detected the prices column and timeStamp column to avoid conflicts because hardcoding will cause issues(if there are spelling issues or something else related to specified words).
+- Then I converted both of these columns into correct object notations because matplotlib accepts object.
+
+# Dashboard Using Streamlit
+- To be honest I've no idea about web development so i just copy pasted an online web app code from ChatGPT and integrated into my main prices fetching logic and Well it's not that good but something is better than nothing.
 ---
 
 ## 📌 Features

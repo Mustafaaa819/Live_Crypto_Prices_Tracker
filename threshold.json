@@ -1,6 +1,8 @@
 {
   "bitcoin": 120000,
-  "ethereum":  6000,
+  "ethereum":  2900,
   "dogecoin": 2,
-  "solana": 500
+  "solana": 500,
+  "ripple": 6,
+  "ethena": 3
 }
